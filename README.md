@@ -67,3 +67,37 @@ https://drive.google.com/file/d/18kmeEKfoN4WCubxXUy_zksCONlgnVYvz/view?usp=drive
 ```bash
 pip install -r requirements.txt
 python main.py
+
+💡 Example Queries
+How much for the Pro plan?
+I want a refund for my $200 Enterprise plan
+What is the weather today?
+
+🧠 Key Idea
+
+Not all AI decisions should be automated.
+
+This system separates:
+
+Information retrieval → automated (RAG)
+Financial decisions → human-controlled (HITL)
+
+This ensures safety and reliability in real-world AI systems.
+
+📁 Project Structure
+src/
+  rag/
+  graph/
+  hitl/
+data/
+docs/
+scripts/
+tests/
+
+📌 Notes
+Fully local setup using Ollama (no external APIs)
+Optimized for systems with limited GPU (e.g., RTX 3050)
+Designed for safe AI deployment in financial workflows
+⭐ If you found this useful
+
+Give it a star ⭐ and feel free to connect!
